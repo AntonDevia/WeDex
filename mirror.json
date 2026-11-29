@@ -7,27 +7,27 @@
     "https://ru.hitmoxx.com/",
     "https://ru.hitmox.org/"
   ],
-  "checked_at_ms": 1795924092406,
+  "checked_at_ms": 1795959110417,
   "discovery": "globalping_redirect_with_ru_validation",
-  "source_measurement": "2EIpQc2xTh157EOTG00021ahI",
+  "source_measurement": "2PXEYq10cURKz0E6d00021aqh",
   "discovered_origin": "https://ru.hitmoxx.com/",
-  "discovered_at_ms": 1795924089790,
+  "discovered_at_ms": 1795959107405,
   "ru_checks": [
     {
       "origin": "https://ru.hitmox.net/",
-      "measurement": "2bJENSg9UeYdmzZjH00021ahI",
+      "measurement": "2djltHhuaqkdfsVWS00021aqh",
       "probes": [
         {
           "country": "RU",
-          "network": "MTS",
-          "asn": 8359,
+          "network": "OJSC National Cable Networks",
+          "asn": 42610,
           "http_status": 200,
           "ok": true
         },
         {
           "country": "RU",
-          "network": "Datacheap",
-          "asn": 16262,
+          "network": "MTS",
+          "asn": 8359,
           "http_status": 200,
           "ok": true
         },
