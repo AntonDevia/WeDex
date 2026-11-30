@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>Стенд Яндекс-плеера</title>
+    <style>
+      body {
+        background: #131313;
+        color: #eee;
+        font: 16px system-ui;
+        padding: 40px;
+      }
+      section {
+        background: #292929;
+        border-radius: 18px;
+        padding: 30px;
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+      a {
+        color: #ffec00;
+      }
+      button {
+        padding: 12px;
+      }
+      input {
+        width: 200px;
+      }
+      [role="menu"] {
+        background: #333;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Стенд локальной подмены</h1>
+    <p>
+      Имитация DOM по исследованию 10.11.2026. Оригинал: 220 Hz. MP3 замены: 660
+      Hz.
+    </p>
+    <button id="spa">SPA-навигация</button>
+    <section aria-labelledby="player-region">
+      <h3 id="player-region">Плеер</h3>
+      <a id="track" href="/album/10/track/1001">Fixture One</a
+      ><a href="/artist/10">Fixture Artist</a
+      ><button id="previous" aria-label="Предыдущая песня">Назад</button
+      ><button id="play" aria-label="Воспроизведение">Play / Pause</button
+      ><button id="next" aria-label="Следующая песня">Далее</button
+      ><input
+        type="range"
+        min="0"
+        max="90"
+        value="0"
+        id="seek"
+        aria-label="Управление таймкодом"
+      /><input
+        type="range"
+        min="0"
+        max="1"
+        step=".01"
+        value=".5"
+        id="volume"
+        aria-label="Управление громкостью"
+      /><button
+        id="context-menu"
+        aria-label="Контекстное меню"
+        aria-haspopup="menu"
+        aria-expanded="false"
+      >
+        ⋯
+      </button>
+    </section>
+    <script>
+      const original = new Audio("/fixture.wav");
+      original.volume = 0.5;
+      let index = 0;
+      const ids = ["1001", "1002", "1003"];
+      const titles = ["Fixture One", "Fixture Two", "Fixture Three"];
+      const $ = (id) => document.getElementById(id);
+      let wantPlay = false;
+      const waveMode = new URLSearchParams(location.search).has("wave");
+      if (waveMode) {
+        const root = document.querySelector("section");
+        root.removeAttribute("aria-labelledby");
+        root.setAttribute("aria-label", "Плеер");
+        $("track").removeAttribute("href");
+        const title = document.createElement("span");
+        title.className = "VibePlayerbarTrackName_trackNameText__fixture";
+        title.textContent = titles[index];
+        root.append(title);
+      }
+      function paint() {
+        const seek = $("seek");
+        seek.max = "90";
+        seek.value = String(Math.floor(original.currentTime));
+        seek.setAttribute("value", seek.value);
+        $("play").setAttribute(
+          "aria-label",
+          wantPlay ? "Пауза" : "Воспроизведение",
+        );
+      }
+      async function play() {
+        wantPlay = !wantPlay;
+        if (wantPlay) await original.play();
+        else original.pause();
+        paint();
+      }
+      function next(step = 1) {
+        index = (index + step + 3) % 3;
+        original.currentTime = 0;
+        if (!waveMode) $("track").href = "/album/10/track/" + ids[index];
+        $("track").textContent = titles[index];
+        if (waveMode)
+          document.querySelector(
+            '[class*="VibePlayerbarTrackName_trackNameText__"]',
+          ).textContent = titles[index];
+        if (wantPlay) void original.play();
+        paint();
+      }
+      $("play").onclick = play;
+      $("next").onclick = () => next();
+      $("previous").onclick = () => next(-1);
+      $("seek").oninput = () => {
+        original.currentTime = Number($("seek").value);
+        paint();
+      };
+      $("volume").oninput = () => (original.volume = Number($("volume").value));
+      $("spa").onclick = () => {
+        history.pushState({}, "", "/fixture/other-page");
+        document.querySelector("h1").textContent =
+          "Другая страница, тот же плеер";
+      };
+      $("context-menu").onclick = () => {
+        document.querySelector("[role=menu]")?.remove();
+        const menu = document.createElement("div");
+        menu.setAttribute("role", "menu");
+        menu.setAttribute("aria-labelledby", "context-menu");
+        menu.innerHTML =
+          '<button class="fixture-menu-item" role="menuitem">Поделиться</button>';
+        $("context-menu").setAttribute("aria-expanded", "true");
+        document.body.append(menu);
+        if (waveMode)
+          menu.querySelector("button").onclick = () => {
+            const html = document.createElement("button");
+            html.setAttribute("role", "menuitem");
+            html.textContent = "HTML-код";
+            html.onclick = () => {
+              const dialog = document.createElement("div");
+              dialog.setAttribute("role", "dialog");
+              const code = document.createElement("input");
+              code.className = "ShareIframeEditor_iframeCodeInput__fixture";
+              code.value = `<iframe src="https://music.yandex.ru/iframe/album/10/track/${ids[index]}">Слушайте <a href="https://music.yandex.ru/album/10/track/${ids[index]}">${titles[index]}</a> — <a href="https://music.yandex.ru/artist/10">Fixture Artist</a></iframe>`;
+              const close = document.createElement("button");
+              close.setAttribute("aria-label", "Закрыть");
+              close.onclick = () => dialog.remove();
+              dialog.append(code, close);
+              document.body.append(dialog);
+            };
+            menu.append(html);
+          };
+      };
+      document.addEventListener("keydown", (event) => {
+        if (event.code === "Space" && event.target === document.body) {
+          event.preventDefault();
+          void play();
+        }
+      });
+      original.onended = () => next();
+      setInterval(paint, 250);
+      paint();
+    </script>
+  </body>
+</html>

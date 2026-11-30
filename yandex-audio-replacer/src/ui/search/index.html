@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Найти без цензуры</title>
+  </head>
+  <body>
+    <main class="search-shell">
+      <header>
+        <div class="eyebrow">ЛОКАЛЬНЫЕ ВЕРСИИ</div>
+        <button id="close" class="icon-button" aria-label="Закрыть поиск">
+          ×
+        </button>
+        <h1>Найти без цензуры</h1>
+        <p id="original" class="muted">Определяем трек…</p>
+      </header>
+      <form id="search-form">
+        <label class="search-field"
+          ><span aria-hidden="true">⌕</span
+          ><input
+            id="query"
+            aria-label="Название или исполнитель"
+            placeholder="Название или исполнитель"
+            autocomplete="off"
+          /><button id="search" type="submit" aria-label="Начать поиск">
+            →
+          </button></label
+        >
+      </form>
+      <nav id="sources" aria-label="Источники">
+        <button type="button" data-source="all" class="chip active">Все</button
+        ><button type="button" data-source="hitmo" class="chip">Hitmo</button
+        ><button type="button" data-source="soundcloud" class="chip">
+          SoundCloud</button
+        ><button type="button" data-source="youtube" class="chip">
+          YouTube
+        </button>
+      </nav>
+      <div id="search-status" class="search-status" role="status">
+        Ищем подходящие версии…
+      </div>
+      <div class="content">
+        <div id="results" class="results" aria-label="Найденные версии"></div>
+        <section id="preview-panel" class="preview" hidden>
+          <div class="preview-label">
+            <span class="playing-mark">♪</span>
+            <div>
+              <strong id="preview-title"></strong
+              ><span id="preview-source" class="muted"></span>
+            </div>
+            <button
+              id="stop-preview"
+              class="icon-button"
+              aria-label="Остановить прослушивание"
+            >
+              ×
+            </button>
+          </div>
+          <audio id="preview-audio" controls preload="metadata" hidden></audio>
+          <div id="embed"></div>
+          <a id="open-source" target="_blank" rel="noopener noreferrer"
+            >Открыть в сервисе ↗</a
+          >
+        </section>
+      </div>
+      <footer>
+        <p id="notice" role="status" class="notice" hidden></p>
+        <div id="selection" class="selection muted">
+          Прослушайте вариант и выберите подходящую запись.
+        </div>
+        <button id="confirm" class="primary" disabled>
+          Подтвердить замену
+        </button>
+        <div class="footer-links">
+          <label class="file-link"
+            >Выбрать свой MP3<input
+              id="mp3"
+              type="file"
+              accept=".mp3,audio/mpeg"
+              hidden /></label
+          ><span class="privacy">Сохраняется на устройстве</span>
+        </div>
+        <button id="done" class="primary" hidden>Готово</button>
+      </footer>
+    </main>
+    <script type="module" src="./index.ts"></script>
+  </body>
+</html>

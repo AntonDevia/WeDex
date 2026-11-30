@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Локальные версии · Яндекс Музыка",
+  "description": "Заменяйте отдельные треки своими MP3. Файлы и привязки остаются на вашем устройстве.",
+  "version": "0.4.0",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "offscreen", "alarms", "scripting"],
+  "host_permissions": ["https://music.yandex.ru/*"],
+  "optional_host_permissions": [
+    "https://*/*",
+    "https://*.hitmos.fm/*",
+    "https://ru.hitmo-top.cc/*",
+    "https://soundcloud.com/*",
+    "https://www.youtube.com/*"
+  ],
+  "background": { "service_worker": "service-worker.js", "type": "module" },
+  "action": {
+    "default_popup": "src/ui/popup/index.html",
+    "default_title": "Локальные версии"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/ui/search/index.html",
+        "search.js",
+        "chunks/*",
+        "assets/*"
+      ],
+      "matches": ["https://music.yandex.ru/*"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://music.yandex.ru/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'"
+  },
+  "incognito": "not_allowed"
+}

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Локальные версии</title>
+  </head>
+  <body>
+    <header>
+      <span class="brand-icon">≋</span>
+      <div>
+        <h1>Локальные версии</h1>
+        <p>Ваше звучание в Яндекс Музыке</p>
+      </div>
+      <span class="version">0.4</span>
+    </header>
+    <label class="switch-row"
+      ><span
+        ><strong>Автоматическая замена</strong
+        ><small>Включать сохранённые версии</small></span
+      ><input id="enabled" type="checkbox" role="switch"
+    /></label>
+    <nav>
+      <button id="sources-tab" class="active">Источники</button
+      ><button id="library-tab">Замены <span id="count">0</span></button>
+    </nav>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <main id="sources-view">
+      <div class="source-cards">
+        <section class="source-card">
+          <div class="source-heading">
+            <span class="source-icon hitmo">H</span>
+            <div>
+              <strong>Hitmo</strong><small>Поиск и доступные MP3</small>
+            </div>
+            <input
+              id="source-hitmo"
+              aria-label="Использовать Hitmo"
+              type="checkbox"
+            />
+          </div>
+          <label class="field"
+            >Адрес сайта<input
+              id="hitmo-url"
+              type="url"
+              placeholder="https://rus.hitmos.fm/"
+              spellcheck="false"
+          /></label>
+        </section>
+        <section class="source-card">
+          <div class="source-heading">
+            <span class="source-icon soundcloud">SC</span>
+            <div>
+              <strong>SoundCloud</strong><small>Поиск и прослушивание</small>
+            </div>
+            <input
+              id="source-soundcloud"
+              aria-label="Использовать SoundCloud"
+              type="checkbox"
+            />
+          </div>
+          <button id="soundcloud-login" class="secondary wide">
+            Открыть SoundCloud для входа ↗
+          </button>
+        </section>
+        <section class="source-card compact">
+          <div class="source-heading">
+            <span class="source-icon youtube">▶</span>
+            <div>
+              <strong>YouTube Music</strong><small>Поиск и прослушивание</small>
+            </div>
+            <input
+              id="source-youtube"
+              aria-label="Использовать YouTube Music"
+              type="checkbox"
+            />
+          </div>
+        </section>
+      </div>
+      <div class="settings-actions">
+        <button id="save-settings" class="primary wide">
+          Сохранить настройки
+        </button>
+        <p class="hint center">Поиск версии — в троеточии трека.</p>
+      </div>
+    </main>
+    <main id="library-view" hidden>
+      <input
+        id="filter"
+        type="search"
+        placeholder="Найти замену"
+        aria-label="Поиск замен"
+      />
+      <div id="replacements"></div>
+      <p id="usage" class="hint"></p>
+      <section class="transfer">
+        <strong>Перенос на другое устройство</strong>
+        <p class="hint">ZIP64 с MP3 и настройками. Запись прямо на диск.</p>
+        <div class="backup">
+          <button id="export-backup" class="secondary">Экспорт с MP3</button>
+          <label class="secondary button"
+            >Импорт архива<input
+              id="import-backup"
+              type="file"
+              accept=".zip,application/zip"
+              hidden
+          /></label>
+        </div>
+        <label class="hint transfer-settings"
+          ><input id="restore-settings" type="checkbox" checked /> Восстановить
+          настройки из архива</label
+        >
+      </section>
+      <details>
+        <summary>Хранилище и резервная копия</summary>
+        <div class="backup">
+          <button id="export" class="secondary">JSON без MP3</button
+          ><label class="secondary button"
+            >Импорт JSON<input
+              id="import-json"
+              type="file"
+              accept=".json,application/json"
+              hidden /></label
+          ><button id="integrity" class="text-button">Проверить файлы</button>
+        </div>
+      </details>
+    </main>
+    <footer>
+      <div id="status" class="status" role="status">Подключение к плееру…</div>
+      <details>
+        <summary>Диагностика</summary>
+        <div id="diagnostic-list"></div>
+        <div class="backup">
+          <button id="refresh" class="text-button">Обновить</button
+          ><button id="stop" class="text-button">Остановить подмену</button>
+        </div>
+        <label class="hint"
+          ><input id="logging" type="checkbox" /> Логи диагностики</label
+        >
+      </details>
+    </footer>
+    <script type="module" src="./index.ts"></script>
+  </body>
+</html>

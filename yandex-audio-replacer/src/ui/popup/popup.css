@@ -1,0 +1,458 @@
+:root {
+  font:
+    12px "Segoe UI",
+    system-ui,
+    sans-serif;
+  background: #1d1d21;
+  color: #ededf0;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  width: 380px;
+  margin: 0;
+  max-height: 600px;
+  overflow-y: auto;
+}
+button,
+input {
+  font: inherit;
+}
+button,
+.button {
+  cursor: pointer;
+}
+button {
+  border: 0;
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #ecd736;
+  outline-offset: 2px;
+}
+header {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  background: #eedb35;
+  color: #252414;
+  border-radius: 10px;
+  font-size: 30px;
+  line-height: 29px;
+  text-align: center;
+}
+header h1 {
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.3px;
+  margin: 0;
+}
+header p {
+  color: #92929c;
+  font-size: 10px;
+  margin: 4px 0 0;
+}
+.version {
+  margin-left: auto;
+  color: #73737d;
+  font-size: 10px;
+}
+.switch-row {
+  margin: 0 20px 19px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.switch-row strong {
+  font-weight: 500;
+  font-size: 12px;
+}
+.switch-row small {
+  display: block;
+  font-size: 10px;
+  color: #85858e;
+  margin-top: 4px;
+}
+input[type="checkbox"] {
+  accent-color: #ecdb38;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+input[role="switch"] {
+  appearance: none;
+  background: #494950;
+  border-radius: 14px;
+  width: 34px;
+  height: 19px;
+  position: relative;
+  transition: background 0.15s;
+}
+input[role="switch"]::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  width: 13px;
+  height: 13px;
+  background: #ddd;
+  border-radius: 50%;
+  transition: left 0.15s;
+}
+input[role="switch"]:checked {
+  background: #e9d836;
+}
+input[role="switch"]:checked::after {
+  left: 18px;
+  background: #222;
+}
+nav {
+  display: flex;
+  padding: 0 20px;
+  border-bottom: 1px solid #35353b;
+  gap: 24px;
+}
+nav button {
+  padding: 0 0 11px;
+  background: transparent;
+  color: #9999a3;
+  font-size: 12px;
+  border-bottom: 2px solid transparent;
+}
+nav button.active {
+  color: #eee;
+  border-color: #ead736;
+}
+nav span {
+  font-size: 10px;
+  background: #34343b;
+  border-radius: 10px;
+  padding: 1px 6px;
+  margin-left: 3px;
+}
+main {
+  padding: 16px 20px 10px;
+}
+.source-card {
+  padding: 14px;
+  background: #26262b;
+  border: 1px solid #37373e;
+  border-radius: 11px;
+  margin-bottom: 10px;
+}
+.source-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.source-heading > div {
+  flex: 1;
+}
+.source-heading strong {
+  font-size: 12px;
+  font-weight: 600;
+}
+.source-heading small {
+  display: block;
+  color: #8d8d97;
+  font-size: 10px;
+  margin-top: 4px;
+}
+.source-icon {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.source-icon.hitmo {
+  color: #eca485;
+  background: #493a36;
+}
+.source-icon.soundcloud {
+  color: #f99a58;
+  background: #49352e;
+}
+.source-icon.youtube {
+  color: #ff7d82;
+  background: #442f34;
+}
+.field {
+  display: block;
+  font-size: 10px;
+  color: #9898a2;
+  margin-top: 13px;
+}
+.field input,
+input[type="search"] {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 9px 10px;
+  background: #202024;
+  color: #ddd;
+  border: 1px solid #44444c;
+  border-radius: 7px;
+  outline: none;
+  font-size: 11px;
+}
+.secondary,
+.button {
+  background: #35353c;
+  color: #d4d4dc;
+  border: 1px solid #484850;
+  border-radius: 7px;
+  padding: 8px 11px;
+  font-size: 10px;
+  text-align: center;
+  display: inline-block;
+}
+.secondary:hover {
+  background: #414149;
+}
+.wide {
+  display: block;
+  width: 100%;
+}
+#soundcloud-login {
+  margin-top: 13px;
+}
+.hint {
+  font-size: 10px;
+  line-height: 1.55;
+  color: #81818c;
+  margin: 9px 0 0;
+}
+.center {
+  text-align: center;
+}
+.primary {
+  background: #eedc37;
+  color: #252413;
+  border-radius: 8px;
+  padding: 11px;
+  font-size: 11px;
+  font-weight: 650;
+}
+.primary:hover {
+  background: #f8e644;
+}
+.text-button {
+  background: transparent;
+  color: #a7a7b0;
+  padding: 6px 0;
+  font-size: 10px;
+}
+.text-button:hover {
+  color: #e6d43d;
+}
+.notice {
+  margin: 12px 20px 0;
+  padding: 10px;
+  border-radius: 8px;
+  background: #3c3a25;
+  color: #e8dfa7;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.notice.error {
+  background: #492e30;
+  color: #f2acb3;
+}
+footer {
+  padding: 14px 20px 18px;
+  border-top: 1px solid #35353b;
+  margin-top: 4px;
+}
+.status {
+  font-size: 10px;
+  color: #a0a0ab;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+details {
+  margin-top: 12px;
+}
+summary {
+  font-size: 10px;
+  cursor: pointer;
+  color: #8c8c98;
+}
+.backup {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.mapping {
+  padding: 13px 0;
+  border-bottom: 1px solid #34343c;
+}
+.mapping-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mapping-head > div {
+  min-width: 0;
+  flex: 1;
+}
+.mapping strong {
+  display: block;
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mapping small {
+  display: block;
+  color: #898994;
+  font-size: 10px;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+.mapping .actions {
+  display: flex;
+  gap: 14px;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+.edit {
+  display: grid;
+  gap: 7px;
+  padding-top: 10px;
+}
+.edit input {
+  background: #25252b;
+  color: #eee;
+  border: 1px solid #484850;
+  border-radius: 6px;
+  padding: 7px;
+  width: 100%;
+}
+.empty {
+  padding: 30px 10px;
+  color: #8e8e99;
+  text-align: center;
+  line-height: 1.7;
+  font-size: 11px;
+}
+#diagnostic-list {
+  font-size: 10px;
+  line-height: 1.6;
+  color: #9e9eaa;
+  white-space: pre-line;
+  margin-top: 9px;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+header,
+.switch-row,
+nav,
+footer,
+#notice {
+  flex-shrink: 0;
+}
+main {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+#sources-view {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.source-cards {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+.settings-actions {
+  padding-top: 8px;
+  flex-shrink: 0;
+}
+.settings-actions .hint {
+  margin: 7px 0 0;
+}
+header {
+  padding: 16px 20px;
+}
+.switch-row {
+  margin-bottom: 15px;
+}
+footer {
+  margin-top: 0;
+  padding: 11px 20px 13px;
+}
+.source-card {
+  padding: 12px;
+}
+.source-heading small {
+  margin-top: 3px;
+}
+.source-card {
+  padding: 10px;
+  margin-bottom: 8px;
+}
+.source-icon {
+  width: 26px;
+  height: 26px;
+}
+.field {
+  margin-top: 9px;
+}
+.field input {
+  padding: 7px 10px;
+}
+#soundcloud-login {
+  margin-top: 9px;
+  padding: 7px 10px;
+}
+.transfer {
+  border: 1px solid #393940;
+  border-radius: 9px;
+  padding: 12px;
+  margin-top: 16px;
+}
+.transfer > strong {
+  font-size: 11px;
+  font-weight: 600;
+}
+.transfer .backup {
+  gap: 8px;
+}
+.transfer-settings {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+}
+.transfer-settings input {
+  width: 13px;
+  height: 13px;
+}
+.notice {
+  white-space: pre-line;
+}
+.notice {
+  max-height: 112px;
+  overflow: auto;
+}
