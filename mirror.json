@@ -7,20 +7,20 @@
     "https://ru.hitmoxx.com/",
     "https://ru.hitmox.org/"
   ],
-  "checked_at_ms": 1796784246552,
+  "checked_at_ms": 1796835519431,
   "discovery": "globalping_redirect_with_ru_validation",
-  "source_measurement": "2G36Um6KbwpqWVSBp00021eQW",
+  "source_measurement": "2cKHcEVNhywF5y0oX00021eeI",
   "discovered_origin": "https://ru.hitmoxx.com/",
-  "discovered_at_ms": 1796784243617,
+  "discovered_at_ms": 1796835516763,
   "ru_checks": [
     {
       "origin": "https://ru.hitmox.net/",
-      "measurement": "24Oajl7sMmj3CGW0n00021eQW",
+      "measurement": "2UVfXHAqtWyF5hHO400021eeI",
       "probes": [
         {
           "country": "RU",
-          "network": "Datacheap",
-          "asn": 16262,
+          "network": "Hosting technology",
+          "asn": 48282,
           "http_status": 200,
           "ok": true
         },
