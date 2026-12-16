@@ -7,15 +7,15 @@
     "https://ru.hitmoxx.com/",
     "https://ru.hitmox.org/"
   ],
-  "checked_at_ms": 1797424291669,
+  "checked_at_ms": 1797457769233,
   "discovery": "globalping_redirect_with_ru_validation",
-  "source_measurement": "2XUc5coq8tqg5eHvv00021hCZ",
+  "source_measurement": "2PJEztVyqalWD3O3D00021hLZ",
   "discovered_origin": "https://ru.hitmoxx.com/",
-  "discovered_at_ms": 1797424289010,
+  "discovered_at_ms": 1797457766323,
   "ru_checks": [
     {
       "origin": "https://ru.hitmox.net/",
-      "measurement": "2pajRtGwITfpdGBpU00021hCZ",
+      "measurement": "2wLPiCpXwVNoyvn8P00021hLZ",
       "probes": [
         {
           "country": "RU",
@@ -26,15 +26,15 @@
         },
         {
           "country": "RU",
-          "network": "Datacheap",
-          "asn": 16262,
+          "network": "OJSC National Cable Networks",
+          "asn": 42610,
           "http_status": 200,
           "ok": true
         },
         {
           "country": "RU",
-          "network": "Moscow city telephone network",
-          "asn": 25513,
+          "network": "Hosting technology",
+          "asn": 48282,
           "http_status": 200,
           "ok": true
         }
