@@ -4,93 +4,37 @@
   "source": "https://hitmos.pro/",
   "origin": "https://ru.hitmox.org/",
   "alternatives": [
-    "https://ru.hitmox.net/",
-    "https://ru.hitmoxx.com/"
+    "https://ru.hitmoxx.com/",
+    "https://ru.hitmox.net/"
   ],
-  "checked_at_ms": 1797819577317,
+  "checked_at_ms": 1797850257878,
   "discovery": "globalping_redirect_with_ru_validation",
-  "source_measurement": "2nMfyNTihAf5sKOan00021iuo",
+  "source_measurement": "2riZAYV9cQ6SCSbTq00021j34",
   "discovered_origin": "https://ru.hitmoxx.com/",
-  "discovered_at_ms": 1797819526657,
+  "discovered_at_ms": 1797850254836,
   "ru_checks": [
     {
-      "origin": "https://ru.hitmox.net/",
-      "measurement": "2ZTVTdp1S47CViVoZ00021iuo",
-      "probes": [
-        {
-          "country": "RU",
-          "network": "MTS",
-          "asn": 8359,
-          "http_status": null,
-          "ok": false
-        },
-        {
-          "country": "RU",
-          "network": "Moscow city telephone network",
-          "asn": 25513,
-          "http_status": null,
-          "ok": false
-        },
-        {
-          "country": "RU",
-          "network": "Limited Company Information and Consulting Agency",
-          "asn": 31357,
-          "http_status": 200,
-          "ok": true
-        }
-      ],
-      "ok": false
-    },
-    {
-      "origin": "https://ru.hitmoxx.com/",
-      "measurement": "24eeEUb9rKm7Oa7WP00021iup",
-      "probes": [
-        {
-          "country": "RU",
-          "network": "Moscow city telephone network",
-          "asn": 25513,
-          "http_status": null,
-          "ok": false
-        },
-        {
-          "country": "RU",
-          "network": "MTS",
-          "asn": 8359,
-          "http_status": null,
-          "ok": false
-        },
-        {
-          "country": "RU",
-          "network": "Limited Company Information and Consulting Agency",
-          "asn": 31357,
-          "http_status": 200,
-          "ok": true
-        }
-      ],
-      "ok": false
-    },
-    {
       "origin": "https://ru.hitmox.org/",
-      "measurement": "2RUPfclFTLGx3YZzR00021iup",
+      "measurement": "2wWFMwk52xvU1Benp00021j34",
       "probes": [
+        {
+          "country": "RU",
+          "network": "Datacheap",
+          "asn": 16262,
+          "http_status": 200,
+          "ok": true
+        },
+        {
+          "country": "RU",
+          "network": "Limited Company Information and Consulting Agency",
+          "asn": 31357,
+          "http_status": 200,
+          "ok": true
+        },
         {
           "country": "RU",
           "network": "Hosting technology",
           "asn": 48282,
-          "http_status": 200,
-          "ok": true
-        },
-        {
-          "country": "RU",
-          "network": "MTS",
-          "asn": 8359,
-          "http_status": null,
-          "ok": false
-        },
-        {
-          "country": "RU",
-          "network": "Limited Company Information and Consulting Agency",
-          "asn": 31357,
           "http_status": 200,
           "ok": true
         }
