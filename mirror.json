@@ -7,15 +7,15 @@
     "https://ru.hitmoxx.com/",
     "https://ru.hitmox.net/"
   ],
-  "checked_at_ms": 1797962454861,
+  "checked_at_ms": 1797981430183,
   "discovery": "globalping_redirect_with_ru_validation",
-  "source_measurement": "2jTKxlMVKrVCRPe2n00021jXE",
+  "source_measurement": "2PECnhT4SR7VW3xja00021jcL",
   "discovered_origin": "https://ru.hitmoxx.com/",
-  "discovered_at_ms": 1797962451839,
+  "discovered_at_ms": 1797981427581,
   "ru_checks": [
     {
       "origin": "https://ru.hitmox.org/",
-      "measurement": "25q1lcgSDydFt0skc00021jXE",
+      "measurement": "26gS24zCkWQVyKWcf00021jcL",
       "probes": [
         {
           "country": "RU",
