@@ -7,22 +7,22 @@
     "https://ru.hitmoxx.com/",
     "https://ru.hitmox.net/"
   ],
-  "checked_at_ms": 1797981430183,
+  "checked_at_ms": 1797996381063,
   "discovery": "globalping_redirect_with_ru_validation",
-  "source_measurement": "2PECnhT4SR7VW3xja00021jcL",
+  "source_measurement": "26ei6HY3dxhF9k6vF00021jgM",
   "discovered_origin": "https://ru.hitmoxx.com/",
-  "discovered_at_ms": 1797981427581,
+  "discovered_at_ms": 1797996378078,
   "ru_checks": [
     {
       "origin": "https://ru.hitmox.org/",
-      "measurement": "26gS24zCkWQVyKWcf00021jcL",
+      "measurement": "2M0nSpGMASrnFFToU00021jgM",
       "probes": [
         {
           "country": "RU",
-          "network": "Datacheap",
-          "asn": 16262,
-          "http_status": 200,
-          "ok": true
+          "network": "Moscow city telephone network",
+          "asn": 25513,
+          "http_status": null,
+          "ok": false
         },
         {
           "country": "RU",
@@ -33,10 +33,10 @@
         },
         {
           "country": "RU",
-          "network": "Moscow city telephone network",
-          "asn": 25513,
-          "http_status": null,
-          "ok": false
+          "network": "Datacheap",
+          "asn": 16262,
+          "http_status": 200,
+          "ok": true
         }
       ],
       "ok": true
