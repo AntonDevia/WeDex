@@ -7,27 +7,27 @@
     "https://ru.hitmoxx.com/",
     "https://ru.hitmox.net/"
   ],
-  "checked_at_ms": 1798093270417,
+  "checked_at_ms": 1798124093450,
   "discovery": "globalping_redirect_with_ru_validation",
-  "source_measurement": "2o9iFpgOMXyYVUvTC00021k6P",
+  "source_measurement": "2adnHGN6aylAH3HXU00021kEg",
   "discovered_origin": "https://ru.hitmoxx.com/",
-  "discovered_at_ms": 1798093267707,
+  "discovered_at_ms": 1798124090523,
   "ru_checks": [
     {
       "origin": "https://ru.hitmox.org/",
-      "measurement": "2o2RoCt8Ih1Q6jFi900021k6P",
+      "measurement": "2ksOxieEUUjM0d7HB00021kEg",
       "probes": [
         {
           "country": "RU",
-          "network": "Limited Company Information and Consulting Agency",
-          "asn": 31357,
+          "network": "Datacheap",
+          "asn": 16262,
           "http_status": 200,
           "ok": true
         },
         {
           "country": "RU",
-          "network": "Datacheap",
-          "asn": 16262,
+          "network": "Limited Company Information and Consulting Agency",
+          "asn": 31357,
           "http_status": 200,
           "ok": true
         },
