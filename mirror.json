@@ -7,51 +7,16 @@
     "https://ru.hitmox.org/",
     "https://ru.hitmox.net/"
   ],
-  "checked_at_ms": 1798216840921,
+  "checked_at_ms": 1798235945606,
   "discovery": "globalping_redirect_with_ru_validation",
-  "source_measurement": "2svdjVKWu4sOKqHNz00021kdc",
+  "source_measurement": "2iNxh4s5FTvvsuCLc00021kik",
   "discovered_origin": "https://ru.hitmoxx.com/",
-  "discovered_at_ms": 1798216820353,
+  "discovered_at_ms": 1798235928550,
   "ru_checks": [
     {
-      "origin": "https://ru.hitmox.org/",
-      "measurement": "2uxJculNaMtIbMNHr00021kdc",
-      "probes": [
-        {
-          "country": "RU",
-          "network": "Datacheap",
-          "asn": 16262,
-          "http_status": 200,
-          "ok": true
-        },
-        {
-          "country": "RU",
-          "network": "Moscow city telephone network",
-          "asn": 25513,
-          "http_status": null,
-          "ok": false
-        },
-        {
-          "country": "RU",
-          "network": "ER-Telecom Holding",
-          "asn": 41754,
-          "http_status": null,
-          "ok": false
-        }
-      ],
-      "ok": false
-    },
-    {
       "origin": "https://ru.hitmoxx.com/",
-      "measurement": "2jME7jbMmOt4GCN9r00021kdc",
+      "measurement": "24seGQxKu0pQgsEgJ00021kik",
       "probes": [
-        {
-          "country": "RU",
-          "network": "Datacheap",
-          "asn": 16262,
-          "http_status": 200,
-          "ok": true
-        },
         {
           "country": "RU",
           "network": "Moscow city telephone network",
@@ -61,8 +26,15 @@
         },
         {
           "country": "RU",
-          "network": "Kursktelecom",
-          "asn": 42277,
+          "network": "Datacheap",
+          "asn": 16262,
+          "http_status": 200,
+          "ok": true
+        },
+        {
+          "country": "RU",
+          "network": "Rostelecom",
+          "asn": 12389,
           "http_status": null,
           "ok": false
         }
