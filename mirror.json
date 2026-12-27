@@ -7,23 +7,16 @@
     "https://ru.hitmox.org/",
     "https://ru.hitmox.net/"
   ],
-  "checked_at_ms": 1798235945606,
+  "checked_at_ms": 1798404300127,
   "discovery": "globalping_redirect_with_ru_validation",
-  "source_measurement": "2iNxh4s5FTvvsuCLc00021kik",
+  "source_measurement": "2Gen2TXoEtbIOlKx800021lS0",
   "discovered_origin": "https://ru.hitmoxx.com/",
-  "discovered_at_ms": 1798235928550,
+  "discovered_at_ms": 1798404297363,
   "ru_checks": [
     {
       "origin": "https://ru.hitmoxx.com/",
-      "measurement": "24seGQxKu0pQgsEgJ00021kik",
+      "measurement": "2Lw4lsUTPlu8d8MgT00021lS0",
       "probes": [
-        {
-          "country": "RU",
-          "network": "Moscow city telephone network",
-          "asn": 25513,
-          "http_status": 200,
-          "ok": true
-        },
         {
           "country": "RU",
           "network": "Datacheap",
@@ -33,10 +26,17 @@
         },
         {
           "country": "RU",
-          "network": "Rostelecom",
-          "asn": 12389,
+          "network": "Moscow city telephone network",
+          "asn": 25513,
           "http_status": null,
           "ok": false
+        },
+        {
+          "country": "RU",
+          "network": "Quantum CJSC",
+          "asn": 12418,
+          "http_status": 200,
+          "ok": true
         }
       ],
       "ok": true
